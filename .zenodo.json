@@ -1,0 +1,40 @@
+{
+  "upload_type": "dataset",
+  "title": "戦災復興区画整理事業区域（東京） / War-damage reconstruction land readjustment project areas (Tokyo)",
+  "description": "<p>第二次世界大戦の戦災からの復興において、東京（旧東京市の区域）で実施された戦災復興土地区画整理事業の施行地区を図示したデータです。</p><p>番号の付いた地区（第1地区〜第42地区のうち原図にある地区）と、組合施行の地区の計42地物を収録しています。</p><p>Polygons of the land readjustment project districts carried out in Tokyo for reconstruction from war damage after World War II.</p><h4>出典資料 / Sources</h4><ul><li>東京都建設局区画整理部計画課 編『甦った東京 : 東京都戦災復興土地区画整理事業誌』, 東京都建設局, 1987.3.（国立国会図書館デジタルコレクション、参照 2023-07-10）</li></ul>",
+  "creators": [
+    {
+      "name": "佐々木, 里菜",
+      "affiliation": "東京都立大学"
+    },
+    {
+      "name": "石原, 滉士",
+      "affiliation": "東京都立大学"
+    },
+    {
+      "name": "松澤, 智佳子",
+      "affiliation": "東京都立大学"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "第二次世界大戦",
+    "戦災復興",
+    "土地区画整理事業",
+    "東京",
+    "GIS"
+  ],
+  "language": "jpn",
+  "communities": [
+    {
+      "identifier": "drgis-archive"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://masumura-lab.jp/dr_gis/datasets/drgis-1945-ww2-landreadjustment/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}
