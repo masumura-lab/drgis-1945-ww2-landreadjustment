@@ -1,0 +1,62 @@
+# 災害復興GISデータアーカイブ データセットのメタデータ
+# 現行サイト（masumura.ues.tmu.ac.jp/dr_gis）のダウンロードページの記載をもとに作成。
+
+id: drgis-1945-ww2-landreadjustment
+title:
+  ja: 戦災復興区画整理事業区域（東京）
+  en: War-damage reconstruction land readjustment project areas (Tokyo)
+description:
+  ja: |
+    第二次世界大戦の戦災からの復興において、東京（旧東京市の区域）で実施された戦災復興土地区画整理事業の施行地区を図示したデータです。
+    番号の付いた地区（第1地区〜第42地区のうち原図にある地区）と、組合施行の地区の計42地物を収録しています。
+  en: |
+    Polygons of the land readjustment project districts carried out in Tokyo for reconstruction from war damage after World War II.
+event: 1945-ww2
+regions: [東京都区部]
+period: "1946-"
+version: 1.0.0
+release_date: "2026-12-10"     # TODO: 実際の初回リリース日
+concept_doi: null
+
+creators:
+  - family_name: 佐々木
+    given_name: 里菜
+    affiliation: 東京都立大学
+  - family_name: 石原
+    given_name: 滉士
+    affiliation: 東京都立大学
+  - family_name: 松澤
+    given_name: 智佳子
+    affiliation: 東京都立大学
+contributors: []
+
+license: CC-BY-4.0
+citation_text: 「災害復興に関するGISデータアーカイブ」データ
+
+sources:
+  - text: "東京都建設局区画整理部計画課 編『甦った東京 : 東京都戦災復興土地区画整理事業誌』, 東京都建設局, 1987.3.（国立国会図書館デジタルコレクション、参照 2023-07-10）"
+    url: https://dl.ndl.go.jp/pid/9673405
+method: |
+  『甦った東京』所収の大判地図を、佐々木里菜・松澤智佳子・石原滉士がスキャンしてジオリファレンスし、GeoTIFF形式で作成した（2023年5月）。
+  このラスタデータをもとに、佐々木里菜・石原滉士が事業地区の範囲をトレースし、GeoJSON形式で作成した（2023年5月）。
+  2026年の移行時に、GISソフトが付けた列（OBJECTID・Shape_Length・Shape_Area）を除いた。
+accuracy: |
+  原図のジオリファレンスとトレースによる位置誤差を含む。
+  地区名は原図の表記にならい、一部の地区は工区や枝番（例：第8-1地区）に分けて収録している。
+crs: 6668                       # JGD2011（地理座標）
+
+files:
+  - id: tokyo
+    path: data/tokyo.geojson
+    title: 東京
+    geometry_type: Polygon
+
+attributes:
+  - name: Name
+    type: string
+    description: 事業地区名（例："第1地区"、"新宿組合"、"田端組合第１工区"）
+
+extra_assets: []                # 原図のGeoTIFFはサーバに見当たらないため未収録
+related_maps: []
+related_publications: []
+keywords: [第二次世界大戦, 戦災復興, 土地区画整理事業, 東京, GIS]

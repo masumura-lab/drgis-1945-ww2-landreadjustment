@@ -1,0 +1,29 @@
+# このファイルは metadata.yml から自動生成されます。直接編集しないでください。
+cff-version: 1.2.0
+message: このデータを利用する場合は、以下のとおり引用してください。
+type: dataset
+title: 戦災復興区画整理事業区域（東京）
+abstract: '第二次世界大戦の戦災からの復興において、東京（旧東京市の区域）で実施された戦災復興土地区画整理事業の施行地区を図示したデータです。
+
+  番号の付いた地区（第1地区〜第42地区のうち原図にある地区）と、組合施行の地区の計42地物を収録しています。'
+authors:
+- family-names: 佐々木
+  given-names: 里菜
+  affiliation: 東京都立大学
+- family-names: 石原
+  given-names: 滉士
+  affiliation: 東京都立大学
+- family-names: 松澤
+  given-names: 智佳子
+  affiliation: 東京都立大学
+version: 1.0.0
+date-released: '2026-12-10'
+license: CC-BY-4.0
+keywords:
+- 第二次世界大戦
+- 戦災復興
+- 土地区画整理事業
+- 東京
+- GIS
+url: https://masumura-lab.jp/dr_gis/datasets/drgis-1945-ww2-landreadjustment/
+repository-code: https://github.com/masumura-lab/drgis-1945-ww2-landreadjustment
