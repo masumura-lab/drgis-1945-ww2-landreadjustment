@@ -1,6 +1,6 @@
 # 更新履歴
 
-## 1.0.0 - 未リリース
+## 1.0.0 - 2026-12-13
 
 - GitHub での公開に移行。旧サイト（masumura.ues.tmu.ac.jp/dr_gis）の2023年5月14日版をもとに作成
 - GIS ソフトが付けた列（OBJECTID, Shape_Length, Shape_Area）を削除
